@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1
 # Service: webhook-dispatcher
 # Owner: team-messaging
-FROM amazoncorretto:21.0.4-alpine3.20
+FROM amazoncorretto:21.0.5-alpine3.20
 LABEL org.opencontainers.image.title="webhook-dispatcher-ci"
 ENV CI=true MAVEN_OPTS=-Xmx1g
 WORKDIR /build

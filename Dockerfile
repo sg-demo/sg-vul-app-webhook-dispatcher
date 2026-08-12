@@ -2,11 +2,11 @@
 # Owner: team-messaging
 ARG BUILD_DATE
 # Image: registry.sg-vul-app.example/webhook-dispatcher
-FROM amazoncorretto:21.0.5-al2023 AS build
+FROM amazoncorretto:21.0.8-al2023 AS build
 WORKDIR /src
 COPY . .
 RUN ./mvnw -B -q -DskipTests package
-FROM amazoncorretto:21.0.5-al2023
+FROM amazoncorretto:21.0.8-al2023
 WORKDIR /opt/app
 COPY --from=build /src/target/webhook-dispatcher.jar /opt/app/webhook-dispatcher.jar
 USER 10001
