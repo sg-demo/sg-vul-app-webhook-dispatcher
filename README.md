@@ -10,3 +10,7 @@ Webhook dispatcher: a service in the fictional sg-vul-app platform (Sourcegraph 
 ```
 docker build -t webhook-dispatcher .
 ```
+
+## Local development
+
+Use `Dockerfile.dev` (or the devcontainer) for a hot-reload JVM with a debug port on 5005.
